@@ -12,7 +12,7 @@ library(scales)
 library(haven)
 library(dplyr)
 
-pew <- read_sav('/Users/jencuri/Documents/GitHub/Data4PoliSci/Podcast Survey from Pew/ATP W118.sav')
+pew <- read_sav('/Users/jencuri/Documents/GitHub/Data4PoliticalScience/Podcast Survey from Pew/ATP W118.sav')
 
 ```
 
