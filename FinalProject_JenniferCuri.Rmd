@@ -130,7 +130,7 @@ trust_summary
 
 # Listening frequency by party + age
 
-ggplot(freq_summary,
+plot1 <- ggplot(freq_summary,
        aes(x = factor(podfreq), y = prop, fill = party)) +
   geom_col() +
   facet_grid(age_group ~ party) +
@@ -143,13 +143,15 @@ ggplot(freq_summary,
     fill = "Political affiliation"
   ) +
   theme_minimal()
+
+plot1
 ```
 
 ```{r}
 # plot 2
 # Trust in podcast news by party + age
 
-ggplot(
+plot2 <- ggplot(
   pew_clean %>% filter(!is.na(podtrust)),
   aes(x = party, y = podtrust, fill = party)
 ) +
@@ -164,6 +166,8 @@ ggplot(
   ) +
   theme_minimal() +
   theme(axis.text.x = element_text(angle = 25, hjust = 1))
+
+plot2
 
 ```
 
